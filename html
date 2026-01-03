@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Title AI Generator</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: center; width: 400px; }
+        h1 { color: #333; font-size: 24px; }
+        .upload-box { border: 2px dashed #007bff; padding: 40px; border-radius: 10px; margin: 20px 0; cursor: pointer; transition: 0.3s; }
+        .upload-box:hover { background: #eef6ff; }
+        input[type="file"] { display: none; }
+        button { background: #007bff; color: white; border: none; padding: 12px 25px; border-radius: 5px; font-size: 16px; cursor: pointer; width: 100%; }
+        button:hover { background: #0056b3; }
+        #result { margin-top: 20px; text-align: left; background: #f9f9f9; padding: 10px; border-radius: 5px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🚀 Viral Title AI</h1>
+    <p>Apni video upload karein aur viral titles payein!</p>
+    
+    <div class="upload-box" onclick="document.getElementById('videoFile').click()">
+        <p>Click to Upload Video</p>
+        <input type="file" id="videoFile" accept="video/*">
+    </div>
+
+    <button onclick="generateTitles()">Generate Viral Titles ✨</button>
+
+    <div id="result">
+        <strong>Suggested Titles:</strong>
+        <ul id="titleList"></ul>
+    </div>
+</div>
+
+<script>
+    function generateTitles() {
+        const resultDiv = document.getElementById('result');
+        const list = document.getElementById('titleList');
+        
+        // Abhi ke liye hum dummy data dikha rahe hain
+        resultDiv.style.display = 'block';
+        list.innerHTML = "<li>🔥 Yeh Video Aapki Life Badal Degi!</li><li>Shocking: Maine Yeh Pehle Kyun Nahi Socha?</li><li>3 Steps to Viral Glory 🚀</li>";
+    }
+</script>
+
+</body>
+</html>
